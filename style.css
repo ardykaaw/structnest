@@ -1346,11 +1346,11 @@ This is main CSS file that contains custom style rules used in this template
   height: var(--header-height);
   display: flex;
   align-items: center;
-  background-color: ;
+  background-color: transparent; /* Changed from empty to transparent */
   padding: 40px;
   margin-right: 60px;
   transition: 0.5s all ease-out;
-  width: 150px;
+  width: 200px; /* This width might be causing the logo to not scale */
   position: absolute;
   z-index: 1;
 }
